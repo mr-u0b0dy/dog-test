@@ -11,7 +11,7 @@
     "docus": "latest",
     "ipx": "^3.1.1",
     "nuxt": "^4.3.1",
-    "nuxt-llms": "^0.2.0"
+    "nuxt-llms": "^0.3.2"
   },
   "devDependencies": {
     "@nuxtjs/mcp-toolkit": "^0.7.0",
